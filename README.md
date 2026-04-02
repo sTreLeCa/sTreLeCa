@@ -25,7 +25,7 @@ name: Aleksandre Pluzhnikovi
 role: Backend Developer | Computer Science Student
 location: Batumi, Georgia
 education: Kutaisi International University (2022-Present)
-status: Open to opportunities
+status: .NET Intern at EPAM Systems
 
 expertise:
   - RESTful API development
@@ -41,8 +41,8 @@ interests:
 
 languages:
   english: C1 (Fluent)
-  russian: Native
   georgian: Native
+  russian: Native
 ```
 
 <br>
@@ -53,7 +53,7 @@ languages:
 
 **Programming Languages**
 <br>
-<img src="https://skillicons.dev/icons?i=python,java,c,cs,ocaml,typescript,javascript&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cs,c,java,python,ocaml,typescript&theme=dark" />
 
 **Backend & Web Technologies**
 <br>
@@ -271,16 +271,6 @@ Minor: Applied Mathematics
 </div>
 
 <br>
-
-## 🔭 Currently Learning
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI%20Powered%20Applications-1F2937?style=for-the-badge&labelColor=007ACC&logo=ai&logoColor=white" alt="AI Applications"/>
-<img src="https://img.shields.io/badge/Research%20Methods%20%26%20Tools-1F2937?style=for-the-badge&labelColor=10B981&logo=bookstack&logoColor=white" alt="Research Methods"/>
-<img src="https://img.shields.io/badge/Data%20Science%20with%20Python-1F2937?style=for-the-badge&labelColor=F59E0B&logo=python&logoColor=white" alt="Data Science"/>
-</div>
-
-
 </div>
 
 <br>
@@ -293,8 +283,6 @@ Minor: Applied Mathematics
   [![GitHub](https://img.shields.io/badge/🐙%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sTreLeCa)
 
   <br><br>
-  
-  **💼 Available for internship and entry-level opportunities**
   <br>
   **🚀 Ready to contribute to innovative projects**
   <br>
